@@ -15,10 +15,8 @@
 **[Endpoint]**
 //Get all candidates
 * http://localhost/elclient/public/api/cdd
-
 //Get all elections
 * http://localhost/elclient/public/api/el
-
 //Get elections update
 * http://localhost/elclient/public/api/elup/{id}
 
