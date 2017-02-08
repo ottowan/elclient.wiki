@@ -6,7 +6,7 @@
 2. open browser and type 
    - http://localhost/elclient/public/migrate
 
-[Drop all tables on MySQL]
+**[Drop all tables on MySQL]**
 1. type 
    - http://localhost/elclient/public/migratedd
 
