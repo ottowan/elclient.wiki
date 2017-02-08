@@ -13,11 +13,11 @@
 
 
 **[Endpoint]**
-//Get all candidates
+> Get all candidates
 * http://localhost/elclient/public/api/cdd
-//Get all elections
+>Get all elections
 * http://localhost/elclient/public/api/el
-//Get elections update
+>Get elections update
 * http://localhost/elclient/public/api/elup/{id}
 
 
